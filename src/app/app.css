@@ -1,0 +1,49 @@
+/* Contenedor general */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+app-header {
+  width: 60px;
+  transition: width 0.3s ease;
+  flex-shrink: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+app-header:hover {
+  width: 220px;
+}
+
+app-headerprofesor {
+  width: 60px;
+  transition: width 0.3s ease;
+  flex-shrink: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+app-headerprofesor:hover {
+  width: 220px;
+}
+
+app-headeruser {
+  width: 60px;
+  transition: width 0.3s ease;
+  flex-shrink: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+app-headeruser:hover {
+  width: 220px;
+}
+
+/* Contenido principal */
+.main-content {
+  flex-grow: 1;
+  transition: margin-left 0.3s ease;
+  padding: 0;
+}

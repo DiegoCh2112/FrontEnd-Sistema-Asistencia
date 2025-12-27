@@ -1,0 +1,38 @@
+<div class="perfil-wrapper">
+  <form [formGroup]="form" (ngSubmit)="guardar()" class="card">
+    <h2>Perfil del Profesor</h2>
+
+    <label>Nombre
+      <input type="text" formControlName="nombre" readonly />
+    </label>
+
+    <label>Apellido
+      <input type="text" formControlName="apellido" readonly />
+    </label>
+
+    <label>DNI
+      <input type="text" formControlName="dni" readonly />
+    </label>
+
+    <label>Especialidad
+      <input type="text" formControlName="especialidad" readonly />
+    </label>
+
+    <label>Teléfono
+      <input type="text" formControlName="telefono" />
+    </label>
+    <div *ngIf="form.get('telefono')?.invalid && form.get('telefono')?.touched">
+      Teléfono inválido (9 dígitos).
+    </div>
+
+    <label>Correo
+      <input type="email" formControlName="correo" />
+    </label>
+
+    <label>Contraseña
+      <input type="password" formControlName="contraseña" />
+    </label>
+
+    <button type="submit" [disabled]="form.invalid">Actualizar datos</button>
+  </form>
+</div>

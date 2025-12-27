@@ -1,0 +1,40 @@
+<nav class="sidebar">
+  <ul>
+    <li>
+      <a routerLink="/home">
+      <i class="fa-solid fa-house"></i>
+      <span>Inicio</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/asistenciageneral">
+      <i class="fas fa-user"></i>
+      <span>Asistencia General</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/matricular">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <span>Matricular Alumnos</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/crearprofesor">
+      <i class="fas fa-calendar-check"></i>
+      <span>Crear Profesor</span>
+      </a>
+    </li>
+    <li>
+      <a routerLink="/crearcurso">
+      <i class="fas fa-book"></i>
+      <span>Crear Curso</span>
+      </a>
+    </li>
+    <li (click)="cerrarSesion()">
+  <a routerLink="/login">
+    <i class="fas fa-sign-out-alt"></i>
+    <span>Cerrar Sesión</span>
+  </a>
+</li>
+  </ul>
+</nav>

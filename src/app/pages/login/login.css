@@ -1,0 +1,173 @@
+::-webkit-input-placeholder {
+  color: #ccc;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  width: 100vw;      /* Todo el ancho de la pantalla */
+  height: 100vh;     /* Todo el alto de la pantalla */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #1e1e1e;
+  border-radius: 0;  /* Sin bordes redondeados para que llene completamente */
+  overflow: hidden;
+  box-shadow: none;  /* Opcional: quita sombra si no la necesitas */
+}
+
+.form {
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: gold;
+  text-align: center;
+}
+
+.inp {
+  position: relative;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.inp i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ccc;
+  font-size: 18px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 40px 12px 12px; /* espacio a la derecha para el ícono */
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background: none;
+  border-bottom: 2px solid #eee;
+  color: gold;
+}
+
+.submit {
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, gold, #fff698);
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit:hover {
+  transform: scale(1.03);
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #bbb;
+  text-align: center;
+}
+
+.link {
+  color: gold;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.banner {
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgb(255, 250, 186);
+}
+
+.banner-img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.banner-title {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.banner-text {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.4;
+}
+
+.card {
+  perspective: 1000px;
+  width: 500px;
+  height: 320px;
+  overflow: hidden;
+  position: relative;
+  /* Quitamos border-radius para evitar que afecte la imagen PNG */
+  box-shadow: none;
+}
+
+.card__container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.card__background {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.5s ease, opacity 0.5s ease;
+}
+
+/* Al hacer hover, se borra o desaparece el fondo */
+.card:hover .card__background {
+  filter: blur(4px);
+  opacity: 0.3;
+}
+
+.card__image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transform: scale(0.9) rotateX(20deg);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  pointer-events: none;
+  border-radius: 0; /* aseguramos que no tenga borde redondeado */
+}
+
+.card:hover .card__image {
+  opacity: 1;
+  transform: scale(1.1) rotateX(0deg) translateZ(30px);
+}

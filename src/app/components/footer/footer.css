@@ -1,0 +1,182 @@
+footer {
+  background-color: black;
+}
+.footerContainer {
+  font-family: "Luna";
+  width: 100%;
+  padding: 70px 30px 20px;
+  background-color: black;
+}
+
+.footerNav {
+  margin: 20px 0;
+  font-family: "Luna";
+}
+.footerNav ul {
+  display: flex;
+  justify-content: center;
+  font-family: "Luna";
+}
+.footerNav ul li a {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+  margin: 25px;
+  text-decoration: none;
+  font-size: 1.3em;
+  opacity: 0.7;
+  transition: 0.5s;
+}
+.footerNav ul li a:hover {
+  opacity: 1;
+}
+.footerBottom {
+  font-family: "Luna";
+  background-color: black;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+.footerBottom p {
+  color: white;
+}
+.designer {
+  opacity: 0.7;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0px 5px;
+}
+.wrapper {
+  display: flex;
+  justify-content: center;
+  background-color: black;
+}
+.wrapper a {
+  color: white;
+}
+
+.hover-fx,
+.hover-fx-1,
+.hover-fx-2,
+.hover-fx-3 {
+  font-size: 2rem;
+  display: inline-block;
+  cursor: pointer;
+  margin: 15px;
+  width: 80px;
+  height: 80px;
+  line-height: 84px;
+  border-radius: 50%;
+  text-align: center;
+  position: relative;
+  color: white;
+  background-color: black;
+  transition: 300ms;
+}
+
+.hover-fx {
+  background-color: blue;
+}
+
+.hover-fx-1 {
+  background-color: purple;
+}
+
+.hover-fx-2 {
+  background-color: skyblue;
+}
+
+.hover-fx-3 {
+  background-color: red;
+}
+
+.hover-fx:after {
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  content: "";
+  box-sizing: content-box;
+  box-shadow: 0 0 0 3px white;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 300ms;
+}
+.hover-fx-1:after {
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  content: "";
+  box-sizing: content-box;
+  box-shadow: 0 0 0 3px rgb(2, 0, 0);
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 300ms;
+}
+.hover-fx-2:after {
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  content: "";
+  box-sizing: content-box;
+  box-shadow: 0 0 0 3px white;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 300ms;
+}
+.hover-fx-3:after {
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  content: "";
+  box-sizing: content-box;
+  box-shadow: 0 0 0 3px white;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 300ms;
+}
+
+.hover-fx:hover:after {
+  opacity: 1;
+  transform: scale(1.15);
+  box-shadow: 0 0 0 3px blue, 0px 0px 50px blue, 0px 0px 100px blue;
+}
+.hover-fx-1:hover:after {
+  opacity: 1;
+  transform: scale(1.15);
+  box-shadow: 0 0 0 3px purple, 0px 0px 50px purple, 0px 0px 100px purple;
+}
+
+.hover-fx-2:hover:after {
+  opacity: 1;
+  transform: scale(1.15);
+  box-shadow: 0 0 0 3px skyblue, 0px 0px 50px skyblue, 0px 0px 100px skyblue;
+}
+
+.hover-fx-3:hover:after {
+  opacity: 1;
+  transform: scale(1.15);
+  box-shadow: 0 0 0 3px red, 0px 0px 50px red, 0px 0px 100px red;
+}
+
+@media (max-width: 700px) {
+  .footerNav ul {
+    flex-direction: column;
+  }
+  .footerNav ul li {
+    width: 100%;
+    text-align: center;
+    margin: 10px;
+  }
+}

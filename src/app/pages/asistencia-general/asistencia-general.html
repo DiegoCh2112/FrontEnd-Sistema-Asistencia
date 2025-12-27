@@ -1,0 +1,40 @@
+<div class="contenido-flex">
+<div class="scanner-wrapper">
+  <div class="scanner-contenedor">
+    <div class="scanner-header">
+      <span class="scanner-icon">📷</span>
+      <span class="scanner-label">Escáner QR</span>
+    </div>
+
+    <div id="reader" class="scanner-area"></div>
+
+    <div class="scanner-controls">
+      <button *ngIf="!scanning" (click)="startScanner()">Activar cámara</button>
+      <button *ngIf="scanning" (click)="stopScanner()">Desactivar cámara</button>
+    </div>
+
+    <div *ngIf="qrResult" class="scanner-result">
+      <p>Resultado:</p>
+      <div class="result-box">{{ qrResult }}</div>
+    </div>
+
+    <div class="btncerrarasist">
+  <button (click)="enviarAlertas()">Enviar alertas a padres</button>
+</div>
+  </div>
+</div>
+
+<br>
+<br>
+<div class="tarjeta-position" *ngIf="alumno">
+  <div class="tarjeta-wrapper" (mousemove)="onMouseMove($event)" (mouseleave)="resetTransform()">
+    <div class="tarjeta bg-comillas" #tarjetaRef>
+      <div class="foto">
+        <img [src]="alumno.foto || '/img/persona.jpg'" alt="Foto del alumno" />
+      </div>
+      <div class="nombre">{{ alumno.nombre }} {{ alumno.apellido }}</div>
+      <div class="mensaje">DNI: {{ alumno.dni }}</div>
+    </div>
+  </div>
+</div>
+</div>

@@ -1,0 +1,39 @@
+<div class="fondo">
+<div class="form-container">
+  <form (ngSubmit)="crearProfesor()" #profesorForm="ngForm">
+    <h2>Crear Profesor</h2>
+
+    <div class="form-group">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" name="nombre" [(ngModel)]="profesor.nombre" required />
+    </div>
+
+    <div class="form-group">
+      <label for="apellido">Apellido</label>
+      <input type="text" id="apellido" name="apellido" [(ngModel)]="profesor.apellido" required />
+    </div>
+
+    <div class="form-group">
+      <label for="dni">DNI</label>
+      <input type="number" id="dni" name="dni" [(ngModel)]="profesor.dni" required />
+    </div>
+
+    <div class="form-group">
+      <label for="telefono">Teléfono</label>
+      <input type="number" id="telefono" name="telefono" [(ngModel)]="profesor.telefono" required />
+    </div>
+
+    <div class="form-group">
+      <label for="especialidad">Especialidad</label>
+      <input type="text" id="especialidad" name="especialidad" [(ngModel)]="profesor.especialidad" required />
+    </div>
+
+    <div class="form-group">
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" name="correo" [(ngModel)]="profesor.userCreateDTO.correo" required />
+    </div>
+
+    <button type="submit">Crear</button>
+  </form>
+</div>
+</div>

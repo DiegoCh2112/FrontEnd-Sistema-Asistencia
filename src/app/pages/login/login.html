@@ -1,0 +1,52 @@
+<div class="page">
+  <div class="wrapper">
+    <form class="form" (ngSubmit)="iniciarSesion()" #loginForm="ngForm">
+      <h1 class="title">Iniciar sesión</h1>
+
+      <div class="inp">
+        <input
+          type="text"
+          class="input"
+          placeholder="Correo"
+          [(ngModel)]="correo"
+          name="correo"
+          required
+        />
+        <i class="fa-solid fa-user"></i>
+      </div>
+
+      <div class="inp">
+        <input
+          type="password"
+          class="input"
+          placeholder="Contraseña"
+          [(ngModel)]="contrasena"
+          name="contrasena"
+          required
+        />
+        <i class="fa-solid fa-lock"></i>
+      </div>
+
+      <button class="submit" type="submit">Iniciar sesión</button>
+
+      <p class="footer">
+        Coloque sus datos<a href="#" class="link"> Correo y Contraseña</a>
+      </p>
+    </form>
+
+    <div class="banner">
+      <div class="card">
+  <div class="card__container">
+    <img class="card__background" src="/img/parados.png" />
+    <img src="/img/saltando.png" class="card__image" />
+  </div>
+</div>
+
+      <h1 class="banner-title">Bienvenido</h1>
+      <p class="banner-text">
+        Sistema de Asistencias<br />
+        Registra tu ingreso de forma rápida y segura
+      </p>
+    </div>
+  </div>
+</div>

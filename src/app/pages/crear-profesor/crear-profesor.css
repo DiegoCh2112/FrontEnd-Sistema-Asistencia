@@ -1,0 +1,80 @@
+.fondo{
+    background-color: rgb(255, 250, 186);
+    min-height: 100vh;         /* para cubrir toda la altura de la pantalla */
+    padding: 20px;
+}
+
+.form-container {
+  background-color: #000;
+  color: #d4af37;
+  padding: 2.5rem;
+  border-radius: 16px;
+  max-width: 480px;
+  margin: 4rem auto;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+  font-family: 'Segoe UI', sans-serif;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+form h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+  background-color: #111;
+  color: #fff;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #ffdd57;
+}
+
+button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #d4af37;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ffdd57;
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

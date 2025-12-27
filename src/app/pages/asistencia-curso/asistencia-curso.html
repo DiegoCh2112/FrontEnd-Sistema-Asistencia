@@ -1,0 +1,56 @@
+<div class="asistencia-wrapper">
+  <!-- Lista de cursos -->
+  <aside class="cursos-card">
+    <h3>Cursos</h3>
+    <ul>
+      <li *ngFor="let c of cursos()"
+          (click)="seleccionarCurso(c.idcurso)"
+          [class.activo]="c.idcurso === idCursoSeleccionado()">
+        {{ c.nombrecurso }}
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Tabla de alumnos y radio buttons -->
+  <section class="alumnos-card" *ngIf="idCursoSeleccionado()">
+    <h3>Alumnos – Curso {{ idCursoSeleccionado() }}</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Apellido</th>
+          <th>Presente</th>
+          <th>Falta</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let a of alumnos()">
+          <td>{{ a.idalumno }}</td>
+          <td>{{ a.nombre }}</td>
+          <td>{{ a.apellido }}</td>
+
+          <!-- Radio: Presente -->
+          <td>
+            <input type="radio"
+                   name="estado{{a.idalumno}}"
+                   value="Presente"
+                   [checked]="estadoAsistencias()[a.idalumno] === 'Presente'"
+                   (change)="cambiarEstado(a.idalumno, 'Presente')" />
+          </td>
+
+          <!-- Radio: Falta -->
+          <td>
+            <input type="radio"
+                   name="estado{{a.idalumno}}"
+                   value="Falto"
+                   [checked]="estadoAsistencias()[a.idalumno] === 'Falto'"
+                   (change)="cambiarEstado(a.idalumno, 'Falto')" />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button class="btn-registrar" (click)="registrar()">Registrar asistencia</button>
+  </section>
+</div>

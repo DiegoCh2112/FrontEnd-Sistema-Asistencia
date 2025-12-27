@@ -1,0 +1,12 @@
+<div class="layout">
+  <ng-container *ngIf="showHeader()">
+    <app-header *ngIf="rol() === 'admin'"></app-header>
+    <app-headerprofesor *ngIf="rol() === 'profesor'"></app-headerprofesor>
+    <app-headeruser *ngIf="rol() === 'user'"></app-headeruser>
+  </ng-container>
+
+  <div class="main-content">
+    <router-outlet></router-outlet>
+    <app-footer></app-footer>
+  </div>
+</div>

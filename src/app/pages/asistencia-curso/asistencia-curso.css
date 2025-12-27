@@ -1,0 +1,100 @@
+/* contenedor principal */
+.asistencia-wrapper {
+  min-height: 100vh;
+  background-color: rgb(255, 250, 186);
+  color: #f5c518;
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* tarjeta de cursos */
+.cursos-card {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 220px;
+  height: fit-content;
+  box-shadow: 0 2px 8px rgba(245, 197, 24, 0.3);
+}
+
+.cursos-card h3 {
+  margin-top: 0;
+  text-align: center;
+  border-bottom: 1px solid #f5c51844;
+  padding-bottom: 0.5rem;
+}
+
+.cursos-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cursos-card li {
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.cursos-card li:hover,
+.cursos-card li.activo {
+  background: #f5c518;
+  color: #000;
+}
+
+/* tarjeta de alumnos */
+.alumnos-card {
+  flex: 1;
+  background: #1a1a1a;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(245, 197, 24, 0.3);
+  overflow-x: auto;
+}
+
+.alumnos-card h3 {
+  margin-top: 0;
+  text-align: center;
+  border-bottom: 1px solid #f5c51844;
+  padding-bottom: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+thead tr {
+  background: #2b2b2b;
+}
+
+th, td {
+  padding: 0.6rem;
+  text-align: center;
+  border-bottom: 1px solid #f5c51844;
+}
+
+input[type="radio"] {
+  accent-color: #f5c518;
+  cursor: pointer;
+}
+
+.btn-registrar {
+  background: #f5c518;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #000;
+  transition: background 0.3s;
+}
+
+.btn-registrar:hover {
+  background: #e0b800;
+}

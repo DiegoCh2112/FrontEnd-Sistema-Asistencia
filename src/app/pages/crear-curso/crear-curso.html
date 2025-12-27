@@ -1,0 +1,32 @@
+<div class="form-wrapper">
+  <form [formGroup]="form" (ngSubmit)="submit()" class="form-container">
+    <h2>Crear Curso</h2>
+
+    <label>
+      Nombre del curso:
+      <input type="text" formControlName="nombrecurso" placeholder="Ej. Matemática" />
+    </label>
+
+    <label>
+      Grado:
+      <select formControlName="idgrado">
+        <option [ngValue]="null" disabled>Seleccione un grado</option>
+        <option *ngFor="let g of grados" [ngValue]="g.idgrado">
+          {{ g.grado }}
+        </option>
+      </select>
+    </label>
+
+    <label>
+      Profesor:
+      <select formControlName="idprofesor">
+        <option [ngValue]="null" disabled>Seleccione un profesor</option>
+        <option *ngFor="let p of profesores" [ngValue]="p.idprofesor">
+          {{ p.nombre }} {{ p.apellido }}
+        </option>
+      </select>
+    </label>
+
+    <button type="submit" [disabled]="form.invalid">Crear curso</button>
+  </form>
+</div>
